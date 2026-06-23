@@ -1,0 +1,31 @@
+{
+  "heading": "G10M4Eng_Assessment_Writing",
+  "topics": [
+    {
+      "heading": "Assessment",
+      "passage": {
+        "title": "<b style='font-size:3rem; text-align:center;'>The Bee</b> By Emily Dickinson",
+        "content": "Like trains of cars on tracks of plush<br>I hear the level bee:<br>A jar across the flowers goes,<br>Their velvet masonry<br> <br>Withstands until the sweet assault<br>Their chivalry consumes,<br>While he, victorious, tilts away<br>To vanquish other blooms.<br> <br>His feet are shod with gauze,<br>His helmet is of gold;<br>His breast, a single onyx<br>With chrysoprase, inlaid.<br> <br>His labor is a chant,<br>His idleness a tune;<br>Oh, for a bee’s experience<br>Of clovers and of noon!"
+      },
+      "questions": [
+  {
+    "questionNo": 1,
+    "section": "short",
+    "marks": 3,
+    "question": "Write a poetry analysis response for the poem “The Bee”<br><i><u>You may use one or two body paragraphs</u></i>",
+    "text_area": "",
+    "answer": [""]
+  },
+  {
+    "questionNo": 2,
+    "section": "short",
+    "marks": 3,
+    "question": "Write an essay on any one of the following topics:<br>1. Describe a railway station. <br>2. Write about a time when you picked up a hobby<br>3. Explain how daily reading is beneficial",
+    "text_area": "",
+    "answer": [""]
+  }
+]
+
+    }
+  ]
+}
